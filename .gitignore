@@ -1,0 +1,12 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Wed Apr 22 14:46:30 2026
+
+@author: bapti
+"""
+
+__pycache__/
+*.pyc
+venv/
+env/
+.env
